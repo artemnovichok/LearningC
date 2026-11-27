@@ -1,1 +1,2 @@
 # LearningC
+by Artamonov Artem
