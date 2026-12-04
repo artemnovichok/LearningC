@@ -13,6 +13,9 @@
 
 void print_static_array(int arr[], size_t size);
 
+int globalInt = 10;
+int unInit;
+
 
 int main()
 {
@@ -51,6 +54,18 @@ int main()
     }
     
     print_static_array(arr, ARRAY_SIZE);
+
+    //многомерные массивы
+
+    int array0m[][ARRAY_SIZE] = { { 1 , 2 , 3, 4, 5}, {1,2,3} }; //размер 10 * sizeof(int), оставшиеся элементы 0 будут
+
+    //указатели
+
+    int *p = NULL; //* - указатель, говорит что прога должна указывать именно на тип int
+    int x = 10;
+    p = &x;
+    printf("%p - x \n %p - p  \n %p - main \n %p - global \n %d - unInit \n", p, &p, &main, &globalInt, &unInit);
+
 
 
     return 0;
