@@ -2,13 +2,10 @@
 
 #define ALPHABET_SIZE 26
 
-int main()
+int main(void)
 {
     int N;
     scanf("%d", &N);
-
-    //skip space
-    getchar();
 
     int c;
     int newC;
